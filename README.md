@@ -1,8 +1,8 @@
 # IPClaim
 
-**Public authorship proof for useful work.**
+**Public and private authorship evidence for useful work.**
 
-IPClaim makes authorship evidence cheap, immediate, public, and verifiable. It gives work a clear record from day one, excludes work already owned, claimed, or disclosed by others by default, reduces avoidable ownership disputes, and leaves more time, money, and trust for implementation.
+IPClaim makes authorship evidence cheap, immediate and independently verifiable, whether the work itself is public or private. It gives work a clear record from day one, excludes work already owned, claimed, or disclosed by others by default, reduces avoidable ownership disputes, and leaves more time, money, and trust for implementation.
 
 The point is not to turn every idea into a fight. The point is to make proof ordinary enough that useful solutions, methods, parts, systems, and technologies can be shown, trusted, adopted, and improved with less friction.
 
@@ -16,6 +16,20 @@ IPClaim attaches four things to a body of work:
 - cryptographic proof files tied to repository contents
 
 The normal proof target is the Git tree hash, which identifies the exact file contents of a repository state without relying on author dates, commit messages, or GitHub metadata.
+
+## Public Claims, Private Evidence
+
+IPClaim addresses the vulnerable period between creating something and being ready to disclose it. You can establish evidence immediately while deciding what to disclose, to whom and when.
+
+You can make a public statement backed by confidential evidence that remains under your control. The public record contains a timestamped cryptographic commitment to the evidence; the private record contains the work and reciprocal cryptographic receipts. The two records can seal each other's signed and timestamped evidence in succession.
+
+Your private record belongs wherever you can best preserve and control it: an encrypted local archive, self-hosted storage, a private repository or another suitable system. GitHub is one option, not a dependency. Retain your keys, original evidence and independent backups. Publish only what you choose to disclose.
+
+This allows disclosure and non-disclosure to coexist throughout development, negotiation, demonstration, collaboration and eventual publication. New disclosures can be linked to earlier confidential evidence without exposing unrelated work. When an overlapping claim arises, relevant evidence can be shown selectively or confidentially to an independent verifier. Either party can then correct the overlap in good faith, preserving the original history without unnecessary conflict.
+
+The public commitment establishes evidence that particular material was committed to by a certain time. Opening the commitment establishes whether the disclosed evidence matches. Legal ownership remains a separate question.
+
+See [Intersecting Public and Private Proofs](docs/INTERSECTING_PROOFS.md) for the proposed reciprocal proof protocol and good-faith correction process. The extension is specified, not yet implemented or independently audited.
 
 ## Quick Start
 
