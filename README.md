@@ -6,6 +6,24 @@ IPClaim makes authorship evidence cheap, immediate and independently verifiable,
 
 The point is not to turn every idea into a fight. The point is to make proof ordinary enough that useful solutions, methods, parts, systems, and technologies can be shown, trusted, adopted, and improved with less friction.
 
+## Why IPClaim exists
+
+**The purpose of work is to make other people's lives better and easier. A system governing intellectual property should serve that purpose.**
+
+IPClaim aims to replace the patent mechanism with an accessible, evidence-based system for recognizing and protecting original contributions. Publishing useful work should strengthen the originator's claim, not diminish the opportunity to protect and benefit from it.
+
+Under the European Patent Convention, an inventor's own public disclosure before filing can defeat patent novelty, subject to narrow exceptions ([Article 54](https://www.epo.org/en/legal/epc/2020/a54.html), [Article 55](https://www.epo.org/en/legal/epc/2020/a55.html)).
+
+We ask the institutions responsible for these rules to answer publicly:
+
+**How does penalizing an inventor for sharing useful knowledge serve the public interest, encourage innovation or improve people's lives?**
+
+What benefit justifies making the protection of useful work conditional on withholding it until a formal application? How does that benefit compare with the progress delayed, the opportunities lost and the resources spent navigating the system?
+
+IPClaim challenges that premise. Disclosure should be evidence of a contribution, not a surrender of the contributor's rights. The objective is a system in which useful work can be shared, verified, adopted and improved, and those who create it can benefit from their contribution.
+
+This challenge remains open until it receives a substantive answer. IPClaim is a proposed alternative rights and evidence framework, not a claim that existing law already grants the protections it seeks.
+
 ## What It Does
 
 IPClaim attaches four things to a body of work:
