@@ -12,13 +12,19 @@ The point is not to turn every idea into a fight. The point is to make proof ord
 
 IPClaim aims to replace the patent mechanism with an accessible, evidence-based system for recognizing and protecting original contributions. Publishing useful work should strengthen the originator's claim, not diminish the opportunity to protect and benefit from it.
 
+This is an international problem. The [World Intellectual Property Organization (WIPO)](https://www.wipo.int/en/web/patents/protection) explains that disclosure before filing can destroy patent novelty. Where grace periods exist, they typically last six or twelve months.
+
 Under the European Patent Convention, an inventor's own public disclosure before filing can defeat patent novelty, subject to narrow exceptions ([Article 54](https://www.epo.org/en/legal/epc/2020/a54.html), [Article 55](https://www.epo.org/en/legal/epc/2020/a55.html)).
 
-We ask the institutions responsible for these rules to answer publicly:
+The United States generally allows a one-year grace period for inventor-originated disclosures ([35 U.S.C. § 102](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title35-section102&num=0&edition=prelim)). Canada, Australia, Japan and South Korea also provide twelve-month periods subject to their own conditions. China and India provide exceptions in specified circumstances rather than a generally unrestricted grace period.
+
+The rules vary, but the problem is shared: keep useful knowledge confidential, or disclose it and risk losing access to patent protection unless formal steps are taken within the applicable time and conditions. A deadline postpones the problem rather than resolving the conflict.
+
+We ask WIPO, national and regional patent authorities, and the legislators responsible for these rules to answer publicly:
 
 **How does penalizing an inventor for sharing useful knowledge serve the public interest, encourage innovation or improve people's lives?**
 
-What benefit justifies making the protection of useful work conditional on withholding it until a formal application? How does that benefit compare with the progress delayed, the opportunities lost and the resources spent navigating the system?
+What benefit justifies making access to patent protection conditional on withholding useful work until a formal application, or imposing a deadline for filing once it has been shared? How does that benefit compare with the progress delayed, the opportunities lost and the resources spent navigating the system?
 
 IPClaim challenges that premise. Disclosure should be evidence of a contribution, not a surrender of the contributor's rights. The objective is a system in which useful work can be shared, verified, adopted and improved, and those who create it can benefit from their contribution.
 
